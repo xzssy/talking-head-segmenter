@@ -1,0 +1,9 @@
+周二早晨，市场出现了一个奇怪的价格差。
+同一种资产，在两个平台上的报价完全不同。
+有人发现，差价来自一个传感器的数据异常。
+系统把错误的数据，当成了真实的行情。
+消息传开后，很多人开始讨论这件事。
+有人说是运气，有人说是对规则的理解。
+差价很快消失了。
+This is only an example story, not a real event.
+It shows how fast markets react to strange signals.
